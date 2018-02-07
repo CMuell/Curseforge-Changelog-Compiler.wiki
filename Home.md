@@ -1,3 +1,3 @@
 ## Welcome to the Curseforge Changelog Compiler wiki!
 
-### Setup
+### [Initial Setup](https://github.com/CMuell/Curseforge-Changelog-Compiler/wiki/Setup) (start here)
