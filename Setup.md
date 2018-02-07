@@ -7,7 +7,8 @@ Before starting `run.bat`, there are a few things you will need to configure.
 You can download Python 3.6.0 [at the bottom of this page](https://www.python.org/downloads/release/python-364/), under 'Files'
 
 ##### You MUST select 'Add Python to environment variables' when installing! The script will not be able to find the Python installation otherwise!
-
+###### Note: May also be 'Add Python 3.6 to PATH'
+![setup_img_0](https://i.imgur.com/kjtwNWb.png "Installer PATH setting")
 ![setup_img_1](https://i.imgur.com/h7rkbWd.png "Environment Variables Setting")
 
 ***
