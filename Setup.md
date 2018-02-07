@@ -60,3 +60,5 @@ Eg. `modpack_name = FTB Revelation - 1.4.0`
 ### Step 5: Save `config.txt` and start `run.bat`
 
 For now, when the script runs, an oauth2 error will appear in the terminal. I'm working on fixing it, but the script should work regardless.
+
+A file `changelog.html` will be generated, and once the script is finished, will be populated with the mod changelogs.
