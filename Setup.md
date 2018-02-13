@@ -54,7 +54,7 @@ Examples:
 
 4. `modpack_name` will be the header of the generated `changelog.html`. I would recommend setting this with the following format: `modpack name - modpack version`, but you could really set this to anything.
 
-Eg. `modpack_name = FTB Revelation - 1.4.0`
+Eg. `modpack_name = FTB Revelation - 1.4.0` or `modpack_name = FTB Revelation 1.3.0 => 1.4.0`
 
 ***
 
