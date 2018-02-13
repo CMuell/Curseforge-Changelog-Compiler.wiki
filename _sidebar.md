@@ -1,4 +1,6 @@
-# Jump to
+### Jump to
+
+***
 
 [Step 1](Setup#step-1-installing-python-364)
 
